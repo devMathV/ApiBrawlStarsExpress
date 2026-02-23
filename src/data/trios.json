@@ -1,0 +1,106 @@
+[
+    {
+        "id": 1,
+        "name": "Wild West"
+    },
+    {
+        "id": 2,
+        "name": "Mystic Wanderers"
+    },
+    {
+        "id": 3,
+        "name": "Biodome"
+    },
+    {
+        "id": 4,
+        "name": "Junkers"
+    },
+    {
+        "id": 5,
+        "name": "Retropolis"
+    },
+    {
+        "id": 6,
+        "name": "Pirates"
+    },
+    {
+        "id": 7,
+        "name": "Undead"
+    },
+    {
+        "id": 8,
+        "name": "Super City"
+    },
+    {
+        "id": 9,
+        "name": "Gift Shop"
+    },
+    {
+        "id": 10,
+        "name": "Arcade"
+    },
+    {
+        "id": 11,
+        "name": "Stunt Show"
+    },
+    {
+        "id": 12,
+        "name": "Castle Courtyard"
+    },
+    {
+        "id": 13,
+        "name": "Snowtel"
+    },
+    {
+        "id": 14,
+        "name": "Goldarm Gang"
+    },
+    {
+        "id": 15,
+        "name": "Velocirapids"
+    },
+    {
+        "id": 16,
+        "name": "Deep Sea"
+    },
+    {
+        "id": 17,
+        "name": "Enchanted Woods"
+    },
+    {
+        "id": 18,
+        "name": "Candyland"
+    },
+    {
+        "id": 19,
+        "name": "Ghost Station"
+    },
+    {
+        "id": 20,
+        "name": "Starr Force"
+    },
+    {
+        "id": 21,
+        "name": "Brawlywood"
+    },
+    {
+        "id": 22,
+        "name": "Rumble Jungle"
+    },
+    {
+        "id": 23,
+        "name": "Town Square"
+    },
+    {
+        "id": 24,
+        "name": "Star Park Hub"
+    },
+    {
+        "id": 25,
+        "name": "Mad Evil Manor"
+    },
+    {
+        "id": 26,
+        "name": "Mystery at the Hub"
+    }
+]
